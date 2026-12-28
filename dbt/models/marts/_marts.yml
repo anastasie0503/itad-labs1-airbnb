@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: main_grouping
+    description: "Метрики по районам: количество, доля, медиана, IQR, доступность"
+    columns:
+      - name: neighbourhood_group
+        description: "Район города"
+        data_tests:
+          - unique
+          - not_null
+      - name: pct_of_total
+        description: "Доля района в общем количестве объявлений, %"
+        data_tests:
+          - not_null
