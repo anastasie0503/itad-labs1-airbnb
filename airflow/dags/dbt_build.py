@@ -1,7 +1,6 @@
 from datetime import datetime, timedelta
 from airflow import DAG
 from airflow.operators.bash import BashOperator
-from airflow.sensors.filesystem import FileSensor
 
 default_args = {
     'owner': 'anastasie0503',
@@ -20,12 +19,9 @@ with DAG(
     tags=['dbt', 'lab-08'],
 ) as dag:
 
-    wait_for_raw = FileSensor(
+    wait_for_raw = BashOperator(
         task_id='wait_for_raw_listings',
-        filepath='/opt/airflow/data/source/listings.csv',
-        poke_interval=30,
-        timeout=600,
-        mode='poke',
+        bash_command='test -f /opt/airflow/data/source/listings.csv || (echo "listings.csv not found" && exit 1)',
     )
 
     dbt_debug = BashOperator(
