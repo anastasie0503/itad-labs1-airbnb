@@ -111,8 +111,8 @@
 | ЛР | Что сделано | Файлы |
 |---|---|---|
 | ЛР 1–2 | Инфраструктура Docker, SeaweedFS, загрузка raw | `docker-compose.yml`, `airflow/dags/ingest_raw.py` |
-| ЛР 3 | Очистка, флаги, карантин | `src/`, `dbt/models/staging/` |
-| ЛР 4 | Витрина `listings.parquet` | `dbt/models/marts/listings.sql`, `docs/mart.md` |
+| ЛР 3 | Очистка, флаги, карантин | `src/`, `dbt/models/staging/`,`docs/data_quality_report.md` |
+| ЛР 4 | Витрина `listings.parquet` | `dbt/models/marts/listings.sql` |
 | ЛР 5 | Метрики (IQR, `pct_of_total`), проверки | `docs/metrics.md`, `notebooks/calculate_metrics.ipynb` |
 | ЛР 6 | Data lineage, маршрут данных, влияние изменения, схема Mermaid | `docs/lineage.md` |
 | ЛР 7 | Визуальный анализ (5 графиков) | `docs/visual_analysis.md`, `reports/figures/plot1_counts.png` … `plot5_availability.png` |
