@@ -1,5 +1,3 @@
-{{ config(materialized='external') }}
-
 select
     id,
     neighbourhood_group,
