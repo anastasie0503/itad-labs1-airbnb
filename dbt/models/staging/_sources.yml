@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "Сырые данные Inside Airbnb, загруженные DAG ingest_raw.py"
+    tables:
+      - name: listings
+        description: "Исходный CSV с объявлениями"
+        external_location: "s3://raw/nyc-airbnb-listings/ingested_on={{ var('source_ingested_on', '2026-11-03') }}/listings.csv"
+        meta:
+          external_location: "s3://raw/nyc-airbnb-listings/ingested_on={{ var('source_ingested_on', '2026-11-03') }}/listings.csv"
