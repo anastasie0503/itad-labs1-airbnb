@@ -26,7 +26,7 @@ with DAG(
 
     dbt_build = BashOperator(
         task_id='dbt_build',
-        bash_command='cd /opt/airflow && dbt build --project-dir dbt --profiles-dir dbt --vars \'{"source_ingested_on": "{{ ds }}"}\'',
+        bash_command='cd /opt/airflow && dbt build --project-dir dbt --profiles-dir dbt --vars \'{"source_ingested_on": "2026-11-03"}\'',
     )
 
     wait_for_raw >> dbt_build
