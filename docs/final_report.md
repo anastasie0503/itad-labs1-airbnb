@@ -92,13 +92,13 @@
 
 **Скриншоты:**
 
-![Успешное выполнение всех дагов проекта] <img width="1919" height="510" alt="image" src="https://github.com/user-attachments/assets/2469b3b6-cc8d-49f3-9a50-e958cd525c09" />
+**Скриншоты:**
 
+![Успешное выполнение всех дагов проекта](../reports/figures/airflow_dags_success.jpg)
 
-![Граф зависимостей дагов из Airflow] <img width="1280" height="514" alt="image" src="https://github.com/user-attachments/assets/13d68f75-fe68-467f-aaa7-5d8321f667c4" />
+![Граф зависимостей дагов из Airflow](../reports/figures/airflow_dag_graph.jpg)
 
-
-![Граф происхождения данных (data lineage) из dbt] <img width="1280" height="606" alt="image" src="https://github.com/user-attachments/assets/bda220b7-851d-4ac1-ae6d-f9c05dd5a039" />
+![Граф происхождения данных (data lineage) из dbt](../reports/figures/dbt_lineage.jpg)
 
 
 ## Заключение
