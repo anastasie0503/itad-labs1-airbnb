@@ -17,6 +17,9 @@ x-airflow-common: &airflow-common
     S3_SECRET_KEY: ${S3_SECRET_KEY}
     PROJECT_ROOT: /opt/airflow/project
     PYTHONPATH: /opt/airflow/project/src
+    DBT_LOG_PATH: /tmp/dbt/logs
+    DBT_TARGET_PATH: /tmp/dbt/target
+    DBT_PACKAGES_INSTALL_PATH: /tmp/dbt/packages
   volumes:
     - ./airflow/dags:/opt/airflow/dags
     - ./config:/opt/airflow/project/config:ro
