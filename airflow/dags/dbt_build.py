@@ -27,9 +27,8 @@ with DAG(
     dbt_build = BashOperator(
         task_id='dbt_build',
         bash_command=(
-            'chmod -R 777 /opt/airflow/project/dbt 2>/dev/null || true; '
             'cd /opt/airflow/project && '
-            'dbt build --project-dir dbt --profiles-dir dbt '
+            '/opt/airflow/project/.venv/bin/dbt build --project-dir dbt --profiles-dir dbt '
             '--vars \'{"source_ingested_on": "2026-11-03"}\''
         ),
     )
